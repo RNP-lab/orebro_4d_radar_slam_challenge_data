@@ -122,6 +122,8 @@ The dataset contains reference localization for the training run:
 
 ## Downloads
 
+$\color{red}{\textsf{The links below are temporarily down, working on the fix.}}$
+
 The dataset can be accessed file-by-file at this [repository](https://orucloud.oru.se/s/AR8arkjXLH4b4AD)
 The shared folder is accessible with the `racoon2026` password.
 
